@@ -1,0 +1,8 @@
+drug,vina_score_kcal_per_mol,cavity,cavity_volume_A3,center_x,center_y,center_z,box_x,box_y,box_z
+Trifluoperazine,-9.2,1,1663,26.869,4.146,14.237,22,29,22
+Celecoxib,-8.6,1,1663,26.869,4.146,14.237,22,29,22
+Lenalidomide,-7.7,1,1663,26.869,4.146,14.237,20,29,20
+Rasagiline,-6.8,1,1663,26.869,4.146,14.237,18,29,18
+ValproicAcid,-5.0,1,1663,26.869,4.146,14.237,17,29,17
+Disulfiram,-4.6,1,1663,26.869,4.146,14.237,20,29,20
+Bortezomib,FAILED,,,,,,,,

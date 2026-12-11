@@ -1,0 +1,8 @@
+drug,hub_gene,pubchem_cid,BBB_probability,BBB_call,vina_score_kcal_per_mol,cavity,cavity_volume_A3,pose_file,complex_file,status
+Trifluoperazine,AKT1,5566,0.999,BBB+,-9.2,1,1663,Trifluoperazine_cavity1_pose_-9.2.pdb,4EKL_Trifluoperazine_cavity1_-9.2_complex.pdb,completed
+Celecoxib,STAT3,2662,0.586,BBB+,-8.6,1,1663,Celecoxib_cavity1_pose_-8.6.pdb,4EKL_Celecoxib_cavity1_-8.6_complex.pdb,completed
+Lenalidomide,TNF,216326,0.990,BBB+,-7.7,1,1663,Lenalidomide_cavity1_pose_-7.7.pdb,4EKL_Lenalidomide_cavity1_-7.7_complex.pdb,completed
+Rasagiline,BCL2,3052776,0.997,BBB+,-6.8,1,1663,Rasagiline_cavity1_pose_-6.8.pdb,4EKL_Rasagiline_cavity1_-6.8_complex.pdb,completed
+Valproic acid,BCL2,3121,0.976,BBB+,-5.0,1,1663,Valproic_acid_cavity1_pose_-5.0.pdb,4EKL_Valproic_acid_cavity1_-5.0_complex.pdb,completed
+Disulfiram,NFKB1,3117,0.893,BBB+,-4.6,1,1663,Disulfiram_cavity1_pose_-4.6.pdb,4EKL_Disulfiram_cavity1_-4.6_complex.pdb,completed
+Bortezomib,NFKB1,387447,0.707,BBB+,FAILED,,,,,failed ligand preparation (boronic acid)

@@ -1,0 +1,6 @@
+gene,GSE112676_log2FC,GSE112676_FDR,GSE112676_direction,GSE112676_passes,GSE153960_log2FC,GSE153960_FDR,GSE153960_direction,GSE153960_passes,consistent_direction,dataset_blood,dataset_cord
+AKT1,-0.122,0.00016,down in ALS,False,-0.227,0.000371,down in ALS,False,True,"GSE112676 (whole blood, GPL6947, 233 ALS vs 508 controls)","GSE153960 (spinal cord cervical, RNA-seq, 155 ALS vs 41 controls)"
+NFKB1,0.007,0.898,up in ALS,False,0.011,0.875,up in ALS,False,True,"GSE112676 (whole blood, GPL6947, 233 ALS vs 508 controls)","GSE153960 (spinal cord cervical, RNA-seq, 155 ALS vs 41 controls)"
+STAT3,0.126,0.000955,up in ALS,False,-0.036,0.64,down in ALS,False,False,"GSE112676 (whole blood, GPL6947, 233 ALS vs 508 controls)","GSE153960 (spinal cord cervical, RNA-seq, 155 ALS vs 41 controls)"
+BCL2,0.048,0.317,up in ALS,False,0.286,0.000464,up in ALS,False,True,"GSE112676 (whole blood, GPL6947, 233 ALS vs 508 controls)","GSE153960 (spinal cord cervical, RNA-seq, 155 ALS vs 41 controls)"
+TNF,0.033,0.257,up in ALS,False,-0.008,0.98,down in ALS,False,False,"GSE112676 (whole blood, GPL6947, 233 ALS vs 508 controls)","GSE153960 (spinal cord cervical, RNA-seq, 155 ALS vs 41 controls)"

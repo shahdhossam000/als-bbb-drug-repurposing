@@ -1,0 +1,55 @@
+{
+  "Trifluoperazine": {
+    "n_protein_atoms": 2685,
+    "n_ligand_atoms": 28,
+    "min_lig_prot_dist_A": 3.02,
+    "n_pairs_under_2A": 0,
+    "n_contact_residues_4A": 21,
+    "contacts": {
+      "GLU 228": 3.02,
+      "ALA 177": 3.22,
+      "GLY 157": 3.29,
+      "ALA 230": 3.3,
+      "GLY 159": 3.41,
+      "THR 291": 3.43,
+      "ASP 292": 3.43,
+      "LYS 158": 3.44,
+      "MET 227": 3.45,
+      "LYS 179": 3.48,
+      "LEU 181": 3.58,
+      "GLY 162": 3.63,
+      "LEU 156": 3.67,
+      "MET 281": 3.71,
+      "PHE 161": 3.73,
+      "PHE 438": 3.74,
+      "VAL 164": 3.75,
+      "THR 211": 3.79,
+      "GLU 234": 3.8,
+      "THR 160": 3.87,
+      "GLU 278": 3.89
+    }
+  },
+  "Celecoxib": {
+    "n_protein_atoms": 2685,
+    "n_ligand_atoms": 28,
+    "min_lig_prot_dist_A": 2.35,
+    "n_pairs_under_2A": 0,
+    "n_contact_residues_4A": 14,
+    "contacts": {
+      "GLY 159": 2.35,
+      "LEU 156": 2.57,
+      "GLY 162": 2.74,
+      "PHE 442": 2.85,
+      "GLU 234": 3.11,
+      "LYS 179": 3.28,
+      "LYS 163": 3.43,
+      "VAL 164": 3.44,
+      "LYS 158": 3.51,
+      "GLY 157": 3.58,
+      "ALA 177": 3.58,
+      "PHE 438": 3.77,
+      "THR 160": 3.81,
+      "MET 281": 3.88
+    }
+  }
+}

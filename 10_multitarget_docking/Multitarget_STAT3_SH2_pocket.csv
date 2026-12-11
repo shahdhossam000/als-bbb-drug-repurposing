@@ -1,0 +1,7 @@
+target,pdb_id,drug,sh2_cavity,sh2_cavity_volume_A3,sh2_vina_score_kcal_per_mol,sh2_contact_overlap,best_blind_score_20cav,sh2_pose_file,sh2_complex_file
+STAT3,6NJS,Trifluoperazine,15,122,-6.0,9/16,-7.3,Trifluoperazine_cavity1_pose_-7.3_p20.pdb,6NJS_Trifluoperazine_cavity1_-7.3_complex_p20.pdb
+STAT3,6NJS,Celecoxib,11,142,-6.1,10/16,-7.5,Celecoxib_cavity2_pose_-7.5_p20.pdb,6NJS_Celecoxib_cavity2_-7.5_complex_p20.pdb
+STAT3,6NJS,Lenalidomide,15,122,-6.2,9/16,-7.5,Lenalidomide_cavity4_pose_-7.5_p20.pdb,6NJS_Lenalidomide_cavity4_-7.5_complex_p20.pdb
+STAT3,6NJS,Rasagiline,15,122,-4.3,7/16,-5.6,Rasagiline_cavity1_pose_-5.6_p20.pdb,6NJS_Rasagiline_cavity1_-5.6_complex_p20.pdb
+STAT3,6NJS,Valproic acid,11,142,-3.7,9/16,-4.4,Valproic_acid_cavity4_pose_-4.4_p20.pdb,6NJS_Valproic_acid_cavity4_-4.4_complex_p20.pdb
+STAT3,6NJS,Disulfiram,15,122,-3.3,7/16,-4.1,Disulfiram_cavity1_pose_-4.1_p20.pdb,6NJS_Disulfiram_cavity1_-4.1_complex_p20.pdb

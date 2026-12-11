@@ -1,8 +1,29 @@
-# Machine Learning-Guided BBB Permeability Screening and Network Pharmacology for Drug Repurposing in ALS-Associated Neuroinflammation
+# Network-Based Hub Gene Discovery and Blood-Brain-Barrier-Aware Docking Prioritize Trifluoperazine and Celecoxib as Candidate AKT1 Inhibitors in Amyotrophic Lateral Sclerosis
 
 Amyotrophic lateral sclerosis and neuroinflammation share a large part of their gene lists. This project asks which of those shared genes sit at the centre of the protein interaction network, and which FDA-approved drugs that already cross the blood-brain barrier act on them. Starting from the top 500 genes of each list, it narrows to 116 protein-coding genes shared by both, builds a STRING network of 800 interactions among 111 proteins with AKT1, NFKB1, STAT3, BCL2 and TNF as the hubs, screens the drugs that target those hubs for blood-brain barrier permeability, and docks the permeable ones against AKT1. Seven of the ten drugs are predicted to cross the barrier, and the two best docking scores are trifluoperazine at -9.2 and celecoxib at -8.6 kcal/mol.
 
+An advanced expansion then asks two harder questions. Does the same drug hold up across all five hubs rather than AKT1 alone, and are the five hubs actually differentially expressed in patient tissue? Six drugs were docked against all five hub proteins (30 runs), and the five hubs were tested in two public ALS datasets (whole blood and spinal cord). Trifluoperazine and celecoxib reach -8.0 kcal/mol or better on three of the five targets, and none of the five hubs passes a |log2FC| >= 1.0 threshold in either dataset.
+
 Poster project for the 8th Egyptian Bioinformatics Workshop poster competition (deadline 13 December 2026).
+
+## BioLens: the platform built from this work
+
+This analysis has been implemented as **BioLens** (https://biolenss-ai.ai.studio), a disease-agnostic, browser-based workbench for computational drug repurposing, founded and developed by Shahd Hossam Helmy.
+
+BioLens turns the six-step pipeline in this repository into one interactive, reproducible workflow that a researcher can point at any condition, not only ALS:
+
+1. Dual-list gene intersection with KEGG and GO enrichment.
+2. PPI network construction with MCC, Degree and Betweenness hub ranking.
+3. Patient cohort validation against differential expression data (log2FC, adjusted p, volcano plots).
+4. Drug mapping with ADMET properties and an optional CNS / blood-brain barrier permeability filter.
+5. Multi-target docking matrix with molecular dynamics metrics and automatic force-field alerts, such as boron-containing ligands failing AutoDock Vina atom typing.
+6. One-click scientific dossier export as a print-ready PDF.
+
+What it changes for a researcher: a question that normally takes a stack of separate web tools, manual spreadsheet steps and hand-built figures becomes one pass through a single workspace, with the whole filtering cascade auditable from raw gene hits down to lead compounds. The analysis itself runs in the browser, so a lab's gene lists and screening tables are worked on locally rather than uploaded to a third-party analysis server; an optional AI research copilot reads the active workspace to help interpret hub genes, compare leads and plan wet-lab validation.
+
+The platform ships six preloaded demo domains, neurology, oncology, immunology, infectious disease, cardiology and metabolic, and the ALS and neuroinflammation study in this repository is its reference benchmark. Preset values in the platform are demonstration data, not new analyses; the numbers in this repository are the source of the ALS preset.
+
+The repository holds the analysis behind the platform, not the platform's own source code.
 
 ## Key numbers
 
@@ -19,6 +40,10 @@ Poster project for the 8th Egyptian Bioinformatics Workshop poster competition (
 | Candidate drugs screened for BBB permeability, ADMETlab 2.0 | 10 |
 | Predicted BBB permeable, probability >= 0.5 | 7 of 10 |
 | Best docking scores against AKT1 (PDB 4EKL, AutoDock Vina) | trifluoperazine -9.2, celecoxib -8.6 kcal/mol |
+| Multi-target stage: drugs x hub proteins docked (CB-Dock3) | 6 x 5 = 30 runs, all completed |
+| Drugs at -8.0 kcal/mol or better on three of the five hubs | trifluoperazine (AKT1, BCL2, TNF), celecoxib (AKT1, BCL2, TNF) |
+| GEO datasets used to check the hubs | GSE112676 (blood, 233 ALS / 508 control), GSE153960 (spinal cord, 155 / 41) |
+| Hub genes passing \|log2FC\| >= 1.0 and FDR < 0.05 | 0 of 5, in both datasets |
 
 ## How it was done
 
@@ -28,6 +53,9 @@ Poster project for the 8th Egyptian Bioinformatics Workshop poster competition (
 4. Run Enrichr KEGG and GO enrichment on the shared genes.
 5. Take the FDA-approved drugs targeting the five hubs from DGIdb, predict their BBB permeability with ADMETlab 2.0, and keep the permeable ones.
 6. Dock each permeable drug against human AKT1 with CB-Dock3 (AutoDock Vina 1.2) and compare the scores.
+7. Repeat the docking for every permeable drug against all five hub proteins (AKT1, NFKB1, STAT3, BCL2, TNF), 30 runs, and read the matrix for drugs that hold across targets.
+8. Check which cavity each pose actually landed in against the reference inhibitor of each structure, so a score is not mistaken for a specific site.
+9. Test the five hubs for differential expression in real ALS tissue: GSE112676 whole blood (microarray) and GSE153960 cervical spinal cord (RNA-seq).
 
 ## Figures
 
@@ -67,6 +95,20 @@ GO Cellular Component 2023.
 
 Best-scoring pose in the AKT1 ATP pocket, with the Vina scores of the six drugs that docked.
 
+### Multi-target docking
+
+![Heatmap of Vina scores for six drugs against five hub proteins](10_multitarget_docking/Fig_multitarget_heatmap.png)
+
+CB-Dock3 blind docking, 6 drugs x 5 hub proteins, best score per target. Two drugs cross -8.0 kcal/mol on three targets: trifluoperazine (-9.2 AKT1, -8.2 BCL2, -8.9 TNF) and celecoxib (-8.6, -8.0, -8.0). Lenalidomide stays between -7.7 and -7.9 on four of the five.
+
+### GEO validation of the hub genes
+
+![Hub gene expression in ALS spinal cord](11_GEO_validation/GSE153960_hub_gene_boxplots.png)
+
+![Volcano plot, ALS versus control spinal cord](11_GEO_validation/GSE153960_volcano.png)
+
+None of the five hubs reaches |log2FC| >= 1.0 in blood or spinal cord. AKT1 is down and BCL2 is up in spinal cord by 15 to 22 percent at FDR < 1e-3, which is significant but small; NFKB1, STAT3 and TNF do not move. The hubs are hubs by network topology, not by large expression change.
+
 ## Folder map
 
 - 01_gene_lists — GeneCards exports (ALS, Neuroinflammation) and the top-500 gene lists used.
@@ -76,6 +118,9 @@ Best-scoring pose in the AKT1 ATP pocket, with the Vina scores of the six drugs 
 - 05_drugs_BBB_screening — FDA-approved drugs from DGIdb for the hub genes, SMILES, ADMETlab 2.0 BBB calls.
 - 06_docking — 3D ligands, docking output against AKT1 (PDB 4EKL), Docking_results.csv and Fig_docking.png.
 - 09_scripts — the two scripts that rebuild the Venn figure and the docking figure from the raw data.
+- 10_multitarget_docking — the 30-run matrix: per-target folders with pose, complex and cavity table, cleaned receptors, master and cavity CSVs, the STAT3 SH2 pass, heatmap (PNG + PDF) and RESULTS_NOTE.md.
+- 11_GEO_validation — the two differential expression analyses: hub-gene and full DE tables, sample maps, figures, README_GEO_validation.md and the six scripts that rebuild it.
+- 12_molecular_dynamics — prepared MD inputs (two upload-ready complexes), separated ligands, pose QC, the protocol to request, and a README stating that no MD has been run yet.
 
 ## Methods (what was actually run)
 
@@ -85,12 +130,19 @@ Best-scoring pose in the AKT1 ATP pocket, with the Vina scores of the six drugs 
 4. Enrichr (KEGG_2021_Human, GO_BP/MF/CC 2023) on the 116 shared genes, FDR-adjusted p-values.
 5. DGIdb for FDA-approved drugs targeting the five hub proteins; canonical SMILES from PubChem; BBB permeability predicted with ADMETlab 2.0 (probability >= 0.5 = BBB+).
 6. Molecular docking with CB-Dock3 (AutoDock Vina 1.2; CB-Dock2's upload endpoint was down, CB-Dock3 is the same lab's current server), blind docking of each BBB+ drug against human AKT1 (PDB 4EKL, 2.0 A, heteroatoms stripped), Vina scores compared. Bortezomib failed ligand preparation twice and has no score.
+7. Multi-target docking, same server and settings: AKT1 4EKL, NFKB1 1NFK (p50 homodimer), STAT3 6NJS chain A, BCL2 6O0K, TNF 2AZ5 (all four protomers, as deposited). Waters, heteroatoms and non-standard residues stripped; five default cavities per target; best score per drug-target kept. The AKT1 column is the first stage's own result, and the AKT1 runs were repeated in the batch as a comparability check (scores moved 0.0 to 0.7 kcal/mol).
+8. Cavity assignment by contact-residue overlap with each structure's reference inhibitor: AKT1 cavity 1 = ATP site (21/21 GDC0068 contacts), BCL2 cavity 2 = BH3 groove (15/22 venetoclax contacts), TNF cavities 3 and 5 = the SPD-304 subunit interfaces (20/40 each). STAT3's five default cavities are not the SH2 pocket, so a second pass requesting 20 cavities located it as cavities 11 and 15.
+9. GEO validation. GSE112676 blood: series matrix already log2 and quantile normalised with the submitter's SVA correction, two-group comparison reproduced in Python as limma's model (empirical-Bayes moderation, prior df 2.19) plus a Welch cross-check, BH FDR. GSE153960 spinal cord: RSEM counts, DESeq2 via PyDESeq2 0.5.2 with `~ platform + group` so the two sequencing batches are a covariate. Thresholds in both: |log2FC| >= 1.0 and FDR < 0.05. As a positive control the spinal cord run recovers the expected motor neuron loss signature.
 
 ## Notes
 
 - 6 of the 116 shared genes (GBA1, HEXB, PEX1, AQP4, ABCD1, GPX1) have no interactions at the 0.700 cut-off and do not appear in the network.
 - PubChem has no 3D conformer for bortezomib; its 3D structure was generated from the SMILES with RDKit (ETKDG + MMFF).
 - GeneCards free text and Neuroinflammation as a term are broad; the top-500 cut-off is the one stated in the project roadmap.
+- The STAT3 column of the multi-target matrix is not a claim about the SH2 domain. Blind docking over the five default cavities lands on surface grooves of the coiled-coil and DNA-binding domains; the SH2 pocket is small and shallow in 6NJS and only appears when 20 cavities are requested, where the best score is lenalidomide -6.2 and trifluoperazine -6.0. Read strictly, none of the six drugs docks well into STAT3's SH2 site.
+- Multi-target scores are Vina scoring-function estimates, not binding free energies; differences under about 1 kcal/mol are not meaningful. Receptors are rigid, waters are removed, and taking each drug's best score across five cavities favours it slightly compared with one fixed pocket. Nothing here is validated experimentally.
+- The GEO result is a null at the project's fold-change threshold, and it is reported as such: the five hubs are hubs of the shared-gene network by topology, not genes with large expression change in patient tissue. Blood and spinal cord are different tissues from the same disease, and both datasets are bulk tissue, so cell-type loss can be diluted.
+- No molecular dynamics has been run. 12_molecular_dynamics holds prepared inputs and the protocol; the run is done on a web server and the results are not in this repository yet.
 - The printed A0 poster and the submitted abstract are not part of this repository.
 
 ## Figures in the project (and what each one is for)

@@ -1,0 +1,11 @@
+drug,hub_gene,pubchem_cid,BBB_probability,BBB_call
+Trifluoperazine,AKT1,5566,0.999,BBB+
+Rasagiline,BCL2,3052776,0.997,BBB+
+Lenalidomide,TNF,216326,0.990,BBB+
+Valproic acid,BCL2,3121,0.976,BBB+
+Disulfiram,NFKB1,3117,0.893,BBB+
+Bortezomib,NFKB1,387447,0.707,BBB+
+Celecoxib,STAT3,2662,0.586,BBB+
+Nelfinavir,AKT1,64143,0.157,BBB-
+Digoxin,STAT3,2724385,0.081,BBB-
+Miltefosine,AKT1,3599,0.004,BBB-

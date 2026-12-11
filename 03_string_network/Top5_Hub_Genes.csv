@@ -1,0 +1,6 @@
+rank,gene,MCC_score,degree,method
+1,AKT1,1.947E+11,44,CytoHubba MCC
+2,NFKB1,1.947E+11,38,CytoHubba MCC
+3,STAT3,1.947E+11,32,CytoHubba MCC
+4,BCL2,1.946E+11,34,CytoHubba MCC
+5,TNF,1.946E+11,47,CytoHubba MCC

@@ -1,0 +1,601 @@
+Rank,Symbol,Description,UniProt_ID,Type,Relevance_Score,Knowledge
+1,SOD1,Superoxide Dismutase 1,P00441,Protein Coding,989.5,94
+2,FUS,FUS RNA Binding Protein,P35637,Protein Coding,859.0,92
+3,ALS2,Alsin Rho Guanine Nucleotide Exchange Factor ALS2,Q96Q42,Protein Coding,818.5,87
+4,SETX,Senataxin,Q7Z333,Protein Coding,765.2,81
+5,VCP,Valosin Containing Protein,P55072,Protein Coding,760.9,96
+6,ALS7,Amyotrophic Lateral Sclerosis 7,,Genetic Locus,755.4,34
+7,ALS3,Amyotrophic Lateral Sclerosis 3 (Autosomal Dominant),,Genetic Locus,744.2,38
+8,ANG,Angiogenin,P03950,Protein Coding,737.6,80
+9,SIGMAR1,Sigma Receptor Chaperone 1,Q99720,Protein Coding,705.5,85
+10,NEFH,Neurofilament Heavy Chain,P12036,Protein Coding,701.2,76
+11,TARDBP,TAR DNA Binding Protein,Q13148,Protein Coding,700.4,87
+12,C9orf72,C9orf72-SMCR8 Complex Subunit,Q96LT7,Protein Coding,683.8,80
+13,HNRNPA1,Heterogeneous Nuclear Ribonucleoprotein A1,P09651,Protein Coding,671.5,93
+14,CHCHD10,Coiled-Coil-Helix-Coiled-Coil-Helix Domain Containing 10,Q8WYQ3,Protein Coding,671.1,74
+15,TBK1,TANK Binding Kinase 1,Q9UHD2,Protein Coding,668.3,96
+16,SQSTM1,Sequestosome 1,Q13501,Protein Coding,668.0,95
+17,VAPB,VAMP Associated Protein B And C,O95292,Protein Coding,649.2,86
+18,PRPH,Peripherin,P41219,Protein Coding,646.5,75
+19,TAF15,TATA-Box Binding Protein Associated Factor 15,Q92804,Protein Coding,643.7,88
+20,MAPT,Microtubule Associated Protein Tau,P10636,Protein Coding,639.4,98
+21,OPTN,Optineurin,Q96CV9,Protein Coding,639.3,91
+22,LOC109504728,Chromosome 9 Open Reading Frame 72 Repeat Instability Region,,Functional Element,638.7,53
+23,DCTN1,Dynactin Subunit 1,Q14203,Protein Coding,632.8,92
+24,ATXN2,Ataxin 2,Q99700,Protein Coding,632.5,89
+25,SPG11,"SPG11 Vesicle Trafficking Associated, Spatacsin",Q96JI7,Protein Coding,631.4,77
+26,UNC13A,Unc-13 Homolog A,Q9UPW8,Protein Coding,613.5,77
+27,MATR3,Matrin 3,P43243,Protein Coding,593.6,84
+28,KIF5A,Kinesin Family Member 5A,Q12840,Protein Coding,592.5,88
+29,NEK1,NIMA Related Kinase 1,Q96PY6,Protein Coding,584.1,86
+30,CYLD,CYLD Lysine 63 Deubiquitinase,Q9NQC7,Protein Coding,581.3,92
+31,ERBB4,Erb-B2 Receptor Tyrosine Kinase 4,Q15303,Protein Coding,580.6,96
+32,UBQLN2,Ubiquilin 2,Q9UHD9,Protein Coding,576.9,76
+33,DAO,D-Amino Acid Oxidase,P14920,Protein Coding,569.9,83
+34,TUBA4A,Tubulin Alpha 4a,P68366,Protein Coding,568.1,92
+35,TRPM7,Transient Receptor Potential Cation Channel Subfamily M Member 7,Q96QT4,Protein Coding,563.6,86
+36,CCNF,Cyclin F,P41002,Protein Coding,559.7,84
+37,GRN,Granulin Precursor,P28799,Protein Coding,559.5,88
+38,FIG4,FIG4 Phosphoinositide 5-Phosphatase,Q92562,Protein Coding,558.7,83
+39,CHMP2B,Charged Multivesicular Body Protein 2B,Q9UQN3,Protein Coding,557.9,82
+40,ANXA11,Annexin A11,P50995,Protein Coding,556.9,80
+41,PFN1,Profilin 1,P07737,Protein Coding,542.3,88
+42,LOC108903148,10p13 OPTN Distal Alu-Mediated Recombination Region,,Functional Element,539.2,59
+43,PSEN1,Presenilin 1,P49768,Protein Coding,538.9,97
+44,SPTLC1,Serine Palmitoyltransferase Long Chain Base Subunit 1,O15269,Protein Coding,538.7,90
+45,HNRNPA2B1,Heterogeneous Nuclear Ribonucleoprotein A2/B1,P22626,Protein Coding,532.1,93
+46,TREM2,Triggering Receptor Expressed On Myeloid Cells 2,Q9NZC2,Protein Coding,525.3,86
+47,PARK7,Parkinsonism Associated Deglycase,Q99497,Protein Coding,523.5,91
+48,PON1,Paraoxonase 1,P27169,Protein Coding,514.0,85
+49,EWSR1,EWS RNA Binding Protein 1,Q01844,Protein Coding,504.7,86
+50,TIA1,TIA1 Cytotoxic Granule Associated RNA Binding Protein,P31483,Protein Coding,500.7,84
+51,GLT8D1,Glycosyltransferase 8 Domain Containing 1,Q68CQ7,Protein Coding,496.0,66
+52,CFAP410,Cilia And Flagella Associated Protein 410,O43822,Protein Coding,494.5,73
+53,SS18L1,SS18L1 Subunit Of BAF Chromatin Remodeling Complex,O75177,Protein Coding,488.3,75
+54,RNASE4,Ribonuclease A Family Member 4,P34096,Protein Coding,487.7,66
+55,EGILA,EGFR Interacting LncRNA,,RNA Gene,486.1,60
+56,DNAJC7,DnaJ Heat Shock Protein Family (Hsp40) Member C7,Q99615,Protein Coding,484.6,79
+57,SOD1-DT,SOD1 Divergent Transcript,,RNA Gene,473.0,62
+58,CSF1R,Colony Stimulating Factor 1 Receptor,P07333,Protein Coding,469.1,96
+59,MASP2,MBL Associated Serine Protease 2,O00187,Protein Coding,468.9,91
+60,SCAF4,SR-Related CTD Associated Factor 4,O95104,Protein Coding,468.5,73
+61,DPP6,Dipeptidyl Peptidase Like 6,P42658,Protein Coding,467.0,78
+62,ENSG00000235105,"Amyotrophic Lateral Sclerosis 2 (Juvenile) Chromosome Region, Candidate 2 (ALS2CR2) Pseudogene",,Pseudogene,465.3,16
+63,ENSG00000271238,ALS2 Amyotrophic Lateral Sclerosis 2 (Juvenile),,Pseudogene,465.3,16
+64,GLE1,GLE1 RNA Export Mediator,Q53GS7,Protein Coding,464.0,80
+65,NOTCH3,Notch Receptor 3,Q9UM47,Protein Coding,463.9,93
+66,LRP12,LDL Receptor Related Protein 12,Q9Y561,Protein Coding,463.6,72
+67,ELP3,Elongator Acetyltransferase Complex Subunit 3,Q9H9T3,Protein Coding,461.5,85
+68,APOE,Apolipoprotein E,P02649,Protein Coding,460.7,96
+69,VRK1,VRK Serine/Threonine Kinase 1,Q99986,Protein Coding,460.6,86
+70,LOC108903149,10p13 OPTN Proximal Alu-Mediated Recombination Region,,Functional Element,457.3,49
+71,SPTLC2,Serine Palmitoyltransferase Long Chain Base Subunit 2,O15270,Protein Coding,456.9,84
+72,NIPA1,NIPA Magnesium Transporter 1,Q7RTP0,Protein Coding,452.7,74
+73,VEGFA,Vascular Endothelial Growth Factor A,P15692,Protein Coding,452.3,97
+74,CAV1,Caveolin 1,Q03135,Protein Coding,451.3,91
+75,PLSA1,"Primary Lateral Sclerosis, Adult, 1",,Genetic Locus,446.8,24
+76,APP,Amyloid Beta Precursor Protein,P05067,Protein Coding,446.1,98
+77,CHRNA4,Cholinergic Receptor Nicotinic Alpha 4 Subunit,P43681,Protein Coding,440.7,90
+78,CHRNB4,Cholinergic Receptor Nicotinic Beta 4 Subunit,P30926,Protein Coding,439.2,86
+79,SYNE1,Spectrin Repeat Containing Nuclear Envelope Protein 1,Q8NF91,Protein Coding,437.3,87
+80,UBQLN4,Ubiquilin 4,Q9NRR5,Protein Coding,437.0,77
+81,SPG7,"SPG7 Matrix AAA Peptidase Subunit, Paraplegin",Q9UQ90,Protein Coding,436.6,89
+82,ARHGEF28,Rho Guanine Nucleotide Exchange Factor 28,Q8N1W1,Protein Coding,430.5,80
+83,SNCA,Synuclein Alpha,P37840,Protein Coding,430.5,93
+84,BICD2,BICD Cargo Adaptor 2,Q8TD16,Protein Coding,430.4,78
+85,LOC130056973,ATAC-STARR-Seq Lymphoblastoid Active Region 9341,,Functional Element,429.6,59
+86,TROAP-AS1,TROAP And PRPH Antisense RNA 1,,RNA Gene,427.9,59
+87,FGGY,FGGY Carbohydrate Kinase Domain Containing,Q96C11,Protein Coding,427.4,69
+88,PON3,Paraoxonase 3,Q15166,Protein Coding,426.9,78
+89,LOC129929032,ATAC-STARR-Seq Lymphoblastoid Silent Region 19822,,Functional Element,424.6,50
+90,CHRNA3,Cholinergic Receptor Nicotinic Alpha 3 Subunit,P32297,Protein Coding,423.0,89
+91,APEX1,Apurinic/Apyrimidinic Endodeoxyribonuclease 1,P27695,Protein Coding,420.6,89
+92,ERLIN1,ER Lipid Raft Associated 1,O75477,Protein Coding,420.3,80
+93,ATXN1,Ataxin 1,P54253,Protein Coding,416.9,81
+94,HFE,Homeostatic Iron Regulator,Q30201,Protein Coding,412.2,89
+95,PLEKHG5,Pleckstrin Homology And RhoGEF Domain Containing G5,O94827,Protein Coding,411.9,82
+96,INS,Insulin,P01308,Protein Coding,411.4,94
+97,TUBA4B,Tubulin Alpha 4b,Q9H853,Protein Coding,411.3,69
+98,BSCL2,"BSCL2 Lipid Droplet Biogenesis Associated, Seipin",Q96G97,Protein Coding,409.1,79
+99,PSEN2,Presenilin 2,P49810,Protein Coding,407.1,95
+100,TMEM106B,Transmembrane Protein 106B,Q9NUM4,Protein Coding,405.3,74
+101,MEF2C,Myocyte Enhancer Factor 2C,Q06413,Protein Coding,405.0,95
+102,LOC130056709,ATAC-STARR-Seq Lymphoblastoid Silent Region 6259,,Functional Element,402.2,59
+103,CYLD-AS2,CYLD Antisense RNA 2,,RNA Gene,399.7,61
+104,LOC129995449,ATAC-STARR-Seq Lymphoblastoid Silent Region 16749,,Functional Element,397.6,57
+105,SPAST,Spastin,Q9UBP0,Protein Coding,397.3,87
+106,LOC130008791,ATAC-STARR-Seq Lymphoblastoid Silent Region 4872,,Functional Element,397.0,52
+107,LOC125177489,Sharpr-MPRA Regulatory Region 15390,,Functional Element,396.2,58
+108,HSPD1,Heat Shock Protein Family D (Hsp60) Member 1,P10809,Protein Coding,395.9,93
+109,PRNP,Prion Protein (Kanno Blood Group),"F7VJQ1, P04156",Protein Coding,395.4,89
+110,ABCA7,ATP Binding Cassette Subfamily A Member 7,Q8IZY2,Protein Coding,392.8,81
+111,TYROBP,Transmembrane Immune Signaling Adaptor TYROBP,O43914,Protein Coding,392.6,84
+112,TSC2,TSC Complex Subunit 2,P49815,Protein Coding,390.2,98
+113,STK16,Serine/Threonine Kinase 16,O75716,Protein Coding,389.2,72
+114,ITPR2,"Inositol 1,4,5-Trisphosphate Receptor Type 2",Q14571,Protein Coding,386.6,92
+115,PRKCG,Protein Kinase C Gamma,P05129,Protein Coding,384.9,93
+116,WASHC5,WASH Complex Subunit 5,Q12768,Protein Coding,384.2,76
+117,GNE,Glucosamine (UDP-N-Acetyl)-2-Epimerase/N-Acetylmannosamine Kinase,Q9Y223,Protein Coding,383.9,84
+118,GBA1,Glucosylceramidase Beta 1,P04062,Protein Coding,380.3,91
+119,TOMM40,Translocase Of Outer Mitochondrial Membrane 40,O96008,Protein Coding,377.9,80
+120,HNRNPD,Heterogeneous Nuclear Ribonucleoprotein D,Q14103,Protein Coding,375.4,88
+121,ATP13A2,ATPase Cation Transporting 13A2,Q9NQ11,Protein Coding,375.1,86
+122,SORL1,Sortilin Related Receptor 1,Q92673,Protein Coding,373.3,83
+123,HEXA,Hexosaminidase Subunit Alpha,P06865,Protein Coding,370.6,89
+124,TSC1,TSC Complex Subunit 1,Q92574,Protein Coding,370.5,96
+125,COMT,Catechol-O-Methyltransferase,P21964,Protein Coding,370.2,94
+126,SPART,Spartin,Q8N0X7,Protein Coding,369.6,76
+127,CAMK1D,Calcium/Calmodulin Dependent Protein Kinase ID,Q8IU85,Protein Coding,369.0,82
+128,MIR659,MicroRNA 659,,RNA Gene,368.4,57
+129,LOC130000954,ATAC-STARR-Seq Lymphoblastoid Silent Region 19461,,Functional Element,366.9,45
+130,PPIA,Peptidylprolyl Isomerase A,P62937,Protein Coding,364.9,90
+131,PON2,Paraoxonase 2,Q15165,Protein Coding,363.6,81
+132,TBP,TATA-Box Binding Protein,P20226,Protein Coding,362.6,91
+133,NPC2,NPC Intracellular Cholesterol Transporter 2,P61916,Protein Coding,362.3,86
+134,REEP1,Receptor Accessory Protein 1,Q9H902,Protein Coding,361.2,75
+135,ARPP21,CAMP Regulated Phosphoprotein 21,Q9UBL0,Protein Coding,360.8,65
+136,HEXB,Hexosaminidase Subunit Beta,P07686,Protein Coding,360.0,92
+137,NPC1,NPC Intracellular Cholesterol Transporter 1,O15118,Protein Coding,357.6,92
+138,MCM10,Minichromosome Maintenance 10 Replication Initiation Factor,Q7L590,Protein Coding,357.0,81
+139,ATL1,Atlastin GTPase 1,Q8WXF7,Protein Coding,356.8,78
+140,GBE1,"1,4-Alpha-Glucan Branching Enzyme 1",Q04446,Protein Coding,356.1,85
+141,SORD,Sorbitol Dehydrogenase,Q00796,Protein Coding,355.8,87
+142,VPS54,VPS54 Subunit Of GARP Complex,Q9P1Q0,Protein Coding,355.2,76
+143,SLC52A3,Solute Carrier Family 52 Member 3,Q9NQ40,Protein Coding,355.2,73
+144,MAOA,Monoamine Oxidase A,P21397,Protein Coding,354.2,90
+145,LOC130001681,ATAC-STARR-Seq Lymphoblastoid Silent Region 19853,,Functional Element,351.0,56
+146,UBE3A,Ubiquitin Protein Ligase E3A,Q05086,Protein Coding,350.3,91
+147,LOC124629354,Sharpr-MPRA Regulatory Region 11953,,Functional Element,350.2,51
+148,PANK2,Pantothenate Kinase 2,Q9BZ23,Protein Coding,347.5,80
+149,CLEC4C,C-Type Lectin Domain Family 4 Member C,Q8WTT0,Protein Coding,347.0,73
+150,TRMT2B,TRNA Methyltransferase 2B,Q96GJ1,Protein Coding,346.7,65
+151,CCDC3,Coiled-Coil Domain Containing 3,Q9BQI4,Protein Coding,345.8,59
+152,DNMT1,DNA Methyltransferase 1,P26358,Protein Coding,345.1,97
+153,CBS,Cystathionine Beta-Synthase,P35520,Protein Coding,343.7,95
+154,PRF1,Perforin 1,P14222,Protein Coding,342.8,87
+155,SLC52A2,Solute Carrier Family 52 Member 2,Q9HAB3,Protein Coding,342.8,73
+156,RAPGEF2,Rap Guanine Nucleotide Exchange Factor 2,Q9Y4G8,Protein Coding,339.2,83
+157,LOC130003372,ATAC-STARR-Seq Lymphoblastoid Active Region 3050,,Functional Element,337.6,33
+158,CHRM1,Cholinergic Receptor Muscarinic 1,P11229,Protein Coding,335.9,82
+159,GH1,Growth Hormone 1,P01241,Protein Coding,335.0,86
+160,LOC121366042,Sharpr-MPRA Regulatory Region 2216,,Functional Element,334.4,32
+161,LOC130003373,ATAC-STARR-Seq Lymphoblastoid Silent Region 2151,,Functional Element,334.4,32
+162,ASAH1,N-Acylsphingosine Amidohydrolase 1,Q13510,Protein Coding,333.8,92
+163,SNCB,Synuclein Beta,Q16143,Protein Coding,333.3,76
+164,ITM2B,Integral Membrane Protein 2B,Q9Y287,Protein Coding,331.2,78
+165,NUP50,Nucleoporin 50,Q9UKX7,Protein Coding,328.9,85
+166,RNF216,Ring Finger Protein 216,Q9NWF9,Protein Coding,327.9,82
+167,PRKAR1B,Protein Kinase CAMP-Dependent Type I Regulatory Subunit Beta,P31321,Protein Coding,326.6,92
+168,TP53COR1,Tumor Protein P53 Pathway Corepressor 1,,RNA Gene,326.4,50
+169,SRCAP,Snf2 Related CREBBP Activator Protein,Q6ZRS2,Protein Coding,324.8,84
+170,LOC112997583,Sharpr-MPRA Regulatory Region 15558,,Functional Element,320.4,50
+171,TIMM8A,Translocase Of Inner Mitochondrial Membrane 8A,O60220,Protein Coding,315.9,73
+172,LGALSL,Galectin Like,Q3ZCW2,Protein Coding,315.4,57
+173,CAV2,Caveolin 2,P51636,Protein Coding,311.6,77
+174,TNFRSF1A,TNF Receptor Superfamily Member 1A,P19438,Protein Coding,298.6,97
+175,PCDHA9,Protocadherin Alpha 9,Q9Y5H5,Protein Coding,298.4,65
+176,ERLIN2,ER Lipid Raft Associated 2,O94905,Protein Coding,292.1,80
+177,SNHG6,Small Nucleolar RNA Host Gene 6,,RNA Gene,272.3,59
+178,TMEM237,Transmembrane Protein 237,Q96Q45,Protein Coding,268.5,73
+179,DYNC1H1,Dynein Cytoplasmic 1 Heavy Chain 1,Q14204,Protein Coding,259.4,93
+180,CATSPERT,Catsper Channel Auxiliary Subunit Tau,Q53TS8,Protein Coding,256.6,65
+181,CTNNB1,Catenin Beta 1,P35222,Protein Coding,250.1,98
+182,MPP4,MAGUK P55 Scaffold Protein 4,Q96JB8,Protein Coding,247.5,69
+183,TRPV4,Transient Receptor Potential Cation Channel Subfamily V Member 4,Q9HBA0,Protein Coding,242.7,90
+184,AMER1,APC Membrane Recruitment Protein 1,Q5JTC6,Protein Coding,241.7,75
+185,RPLP0,Ribosomal Protein Lateral Stalk Subunit P0,P05388,Protein Coding,236.8,90
+186,HLA-DRB1,"Major Histocompatibility Complex, Class II, DR Beta 1",P01911,Protein Coding,234.7,96
+187,LRRK2,Leucine Rich Repeat Kinase 2,Q5S007,Protein Coding,234.1,95
+188,GRIA2,Glutamate Ionotropic Receptor AMPA Type Subunit 2,P42262,Protein Coding,232.9,94
+189,CACNA1A,Calcium Voltage-Gated Channel Subunit Alpha1 A,O00555,Protein Coding,232.8,94
+190,SCFD1,Sec1 Family Domain Containing 1,Q8WVM8,Protein Coding,232.3,81
+191,DST,Dystonin,Q03001,Protein Coding,229.2,90
+192,RNF19A,"Ring Finger Protein 19A, RBR E3 Ubiquitin Protein Ligase",Q9NV58,Protein Coding,228.3,74
+193,PKD1,"Polycystin 1, Transient Receptor Potential Channel Interacting",P98161,Protein Coding,223.0,91
+194,ATP7A,ATPase Copper Transporting Alpha,Q04656,Protein Coding,222.6,90
+195,MEG3,Maternally Expressed 3,,RNA Gene,220.7,72
+196,ITPR1,"Inositol 1,4,5-Trisphosphate Receptor Type 1",Q14643,Protein Coding,220.0,95
+197,RPLP1,Ribosomal Protein Lateral Stalk Subunit P1,P05386,Protein Coding,219.9,80
+198,KIF1A,Kinesin Family Member 1A,Q12756,Protein Coding,218.8,88
+199,CCN2,Cellular Communication Network Factor 2,P29279,Protein Coding,215.4,89
+200,SEPTIN9,Septin 9,Q9UHD8,Protein Coding,214.4,85
+201,RPLP2,Ribosomal Protein Lateral Stalk Subunit P2,P05387,Protein Coding,213.9,83
+202,PGK1,Phosphoglycerate Kinase 1,P00558,Protein Coding,211.7,91
+203,TGFB1,Transforming Growth Factor Beta 1,P01137,Protein Coding,210.0,97
+204,TUBB4A,Tubulin Beta 4A Class IVa,P04350,Protein Coding,209.7,92
+205,SCN2A,Sodium Voltage-Gated Channel Alpha Subunit 2,Q99250,Protein Coding,209.6,92
+206,MOBP,Myelin Associated Oligodendrocyte Basic Protein,Q13875,Protein Coding,209.4,67
+207,GJA1,Gap Junction Protein Alpha 1,P17302,Protein Coding,209.2,94
+208,SLC1A2,Solute Carrier Family 1 Member 2,P43004,Protein Coding,207.5,92
+209,CPT2,Carnitine Palmitoyltransferase 2,P23786,Protein Coding,206.1,86
+210,LAS1L,LAS1 Like Ribosome Biogenesis Factor,Q9Y4W2,Protein Coding,205.0,77
+211,CYP27B1,Cytochrome P450 Family 27 Subfamily B Member 1,O15528,Protein Coding,204.9,83
+212,CDK5,Cyclin Dependent Kinase 5,Q00535,Protein Coding,204.6,95
+213,ARSA,Arylsulfatase A,P15289,Protein Coding,204.5,88
+214,KANK1,KN Motif And Ankyrin Repeat Domains 1,Q14678,Protein Coding,204.4,84
+215,LAMA2,Laminin Subunit Alpha 2,P24043,Protein Coding,204.3,92
+216,PTEN,Phosphatase And Tensin Homolog,P60484,Protein Coding,203.8,98
+217,FMR1,Fragile X Messenger Ribonucleoprotein 1,Q06787,Protein Coding,203.8,89
+218,CREBBP,CREB Binding Lysine Acetyltransferase,Q92793,Protein Coding,202.5,98
+219,IL2RA,Interleukin 2 Receptor Subunit Alpha,P01589,Protein Coding,201.8,93
+220,XIAP,X-Linked Inhibitor Of Apoptosis,P98170,Protein Coding,201.0,93
+221,MTOR,Mechanistic Target Of Rapamycin Kinase,P42345,Protein Coding,200.7,98
+222,PNPLA6,"Patatin Like Domain 6, Lysophospholipase",Q8IY17,Protein Coding,200.3,78
+223,POLG,"DNA Polymerase Gamma, Catalytic Subunit",P54098,Protein Coding,199.3,89
+224,CDK6,Cyclin Dependent Kinase 6,Q00534,Protein Coding,198.3,94
+225,TUBB3,Tubulin Beta 3 Class III,Q13509,Protein Coding,197.8,95
+226,TTR,Transthyretin,P02766,Protein Coding,197.7,89
+227,STUB1,STIP1 Homology And U-Box Containing Protein 1,Q9UNE7,Protein Coding,197.1,92
+228,UCHL1,Ubiquitin C-Terminal Hydrolase L1,P09936,Protein Coding,197.1,87
+229,DHCR24,24-Dehydrocholesterol Reductase,Q15392,Protein Coding,195.8,86
+230,IFNG,Interferon Gamma,P01579,Protein Coding,195.6,89
+231,BDNF,Brain Derived Neurotrophic Factor,P23560,Protein Coding,195.1,94
+232,MALAT1,Metastasis Associated Lung Adenocarcinoma Transcript 1,,RNA Gene,195.0,67
+233,SMN1,"Survival Of Motor Neuron 1, Telomeric",Q16637,Protein Coding,194.6,90
+234,GLA,Galactosidase Alpha,P06280,Protein Coding,194.6,86
+235,DCX,Doublecortin,O43602,Protein Coding,194.1,81
+236,TP53,Tumor Protein P53,P04637,Protein Coding,194.0,100
+237,NEAT1,Nuclear Paraspeckle Assembly Transcript 1,,RNA Gene,193.0,68
+238,LRP4,LDL Receptor Related Protein 4,O75096,Protein Coding,193.0,83
+239,MFSD8,Major Facilitator Superfamily Domain Containing 8,Q8NHS3,Protein Coding,192.7,75
+240,SLC1A3,Solute Carrier Family 1 Member 3,P43003,Protein Coding,192.1,92
+241,PEX1,Peroxisomal Biogenesis Factor 1,O43933,Protein Coding,192.1,82
+242,LAMA5,Laminin Subunit Alpha 5,O15230,Protein Coding,192.0,92
+243,PLEC,Plectin,Q15149,Protein Coding,191.9,92
+244,TNF,Tumor Necrosis Factor,P01375,Protein Coding,191.6,92
+245,ZC4H2,Zinc Finger C4H2-Type Containing,Q9NQZ6,Protein Coding,190.7,69
+246,AIFM1,Apoptosis Inducing Factor Mitochondria Associated 1,O95831,Protein Coding,190.6,88
+247,SGCE,Sarcoglycan Epsilon,O43556,Protein Coding,190.5,79
+248,IL12B,Interleukin 12B,P29460,Protein Coding,189.5,92
+249,HLA-DQB1,"Major Histocompatibility Complex, Class II, DQ Beta 1",P01920,Protein Coding,188.9,92
+250,FAM117B,Family With Sequence Similarity 117 Member B,Q6P1L5,Protein Coding,188.1,51
+251,CACNA1H,Calcium Voltage-Gated Channel Subunit Alpha1 H,O95180,Protein Coding,188.0,92
+252,SMAD2,SMAD Family Member 2,Q15796,Protein Coding,187.3,96
+253,FGFR3,Fibroblast Growth Factor Receptor 3,P22607,Protein Coding,186.1,97
+254,GLRA1,Glycine Receptor Alpha 1,P23415,Protein Coding,185.7,85
+255,SCO2,Synthesis Of Cytochrome C Oxidase 2,O43819,Protein Coding,185.3,80
+256,VHL,Von Hippel-Lindau Tumor Suppressor,P40337,Protein Coding,185.0,94
+257,CHAT,Choline O-Acetyltransferase,P28329,Protein Coding,184.9,85
+258,RBCK1,RANBP2-Type And C3HC4-Type Zinc Finger Containing 1,Q9BYM8,Protein Coding,184.8,89
+259,SLC25A13,Solute Carrier Family 25 Member 13,Q9UJS0,Protein Coding,184.7,88
+260,MIR4516,MicroRNA 4516,,RNA Gene,184.6,58
+261,TUG1,Taurine Up-Regulated 1,A0A6I8PU40,Protein Coding,183.9,54
+262,MIR206,MicroRNA 206,,RNA Gene,183.9,66
+263,ASNS,Asparagine Synthetase (Glutamine-Hydrolyzing),P08243,Protein Coding,183.7,88
+264,TFG,Trafficking From ER To Golgi Regulator,Q92734,Protein Coding,183.5,85
+265,NF1,Neurofibromin 1,P21359,Protein Coding,183.1,96
+266,APTX,Aprataxin,Q7Z2E3,Protein Coding,182.9,85
+267,TSFM,"Ts Translation Elongation Factor, Mitochondrial",P43897,Protein Coding,182.6,80
+268,ABCB1,ATP Binding Cassette Subfamily B Member 1,P08183,Protein Coding,182.2,96
+269,ZFYVE26,Zinc Finger FYVE-Type Containing 26,Q68DK2,Protein Coding,181.8,78
+270,MIR223,MicroRNA 223,,RNA Gene,181.4,69
+271,AQP4,Aquaporin 4,P55087,Protein Coding,181.1,79
+272,COA7,Cytochrome C Oxidase Assembly Factor 7,Q96BR5,Protein Coding,180.6,66
+273,CYP27A1,Cytochrome P450 Family 27 Subfamily A Member 1,Q02318,Protein Coding,179.7,89
+274,SMC1A,Structural Maintenance Of Chromosomes 1A,Q14683,Protein Coding,179.5,89
+275,CCS,Copper Chaperone For Superoxide Dismutase,O14618,Protein Coding,179.1,76
+276,GRIA3,Glutamate Ionotropic Receptor AMPA Type Subunit 3,P42263,Protein Coding,179.1,89
+277,TRAF2,TNF Receptor Associated Factor 2,Q12933,Protein Coding,178.9,94
+278,AOX1,Aldehyde Oxidase 1,Q06278,Protein Coding,178.8,88
+279,ADA,Adenosine Deaminase,P00813,Protein Coding,178.6,94
+280,TH,Tyrosine Hydroxylase,P07101,Protein Coding,178.5,95
+281,GDNF,Glial Cell Derived Neurotrophic Factor,P39905,Protein Coding,177.8,88
+282,HSPA5,Heat Shock Protein Family A (Hsp70) Member 5,P11021,Protein Coding,177.8,90
+283,SCN3A,Sodium Voltage-Gated Channel Alpha Subunit 3,Q9NY46,Protein Coding,177.7,89
+284,LINC-ROR,"Long Independently Transcribed Non-Coding RNA, Regulator Of Reprogramming",,RNA Gene,177.6,61
+285,LRP5,LDL Receptor Related Protein 5,O75197,Protein Coding,177.3,94
+286,TUBA1A,Tubulin Alpha 1a,Q71U36,Protein Coding,176.8,95
+287,MET,"MET Proto-Oncogene, Receptor Tyrosine Kinase",P08581,Protein Coding,175.9,97
+288,ARHGEF9,Cdc42 Guanine Nucleotide Exchange Factor 9,O43307,Protein Coding,175.8,85
+289,PPARG,Peroxisome Proliferator Activated Receptor Gamma,P37231,Protein Coding,175.6,98
+290,AP4M1,Adaptor Related Protein Complex 4 Subunit Mu 1,O00189,Protein Coding,175.5,82
+291,TLR4,Toll Like Receptor 4,O00206,Protein Coding,175.0,95
+292,NONO,Non-POU Domain Containing Octamer Binding,Q15233,Protein Coding,174.6,83
+293,COL1A2,Collagen Type I Alpha 2 Chain,P08123,Protein Coding,174.6,94
+294,FGFR2,Fibroblast Growth Factor Receptor 2,P21802,Protein Coding,174.4,98
+295,UNC13B,Unc-13 Homolog B,O14795,Protein Coding,174.3,83
+296,MFN2,Mitofusin 2,O95140,Protein Coding,174.3,88
+297,LMNA,Lamin A/C,P02545,Protein Coding,174.3,96
+298,CD86,CD86 Molecule,P42081,Protein Coding,174.1,91
+299,BAX,"BCL2 Associated X, Apoptosis Regulator",Q07812,Protein Coding,173.6,93
+300,KIF1B,Kinesin Family Member 1B,O60333,Protein Coding,173.4,89
+301,GLUL,Glutamate-Ammonia Ligase,P15104,Protein Coding,173.2,90
+302,S100B,S100 Calcium Binding Protein B,P04271,Protein Coding,173.0,82
+303,CHCHD2,Coiled-Coil-Helix-Coiled-Coil-Helix Domain Containing 2,Q9Y6H1,Protein Coding,172.6,74
+304,TNFRSF11A,TNF Receptor Superfamily Member 11a,Q9Y6Q6,Protein Coding,172.4,91
+305,AR,Androgen Receptor,P10275,Protein Coding,172.2,97
+306,PLP1,Proteolipid Protein 1,P60201,Protein Coding,172.0,77
+307,SCP2,Sterol Carrier Protein 2,P22307,Protein Coding,171.9,89
+308,XIST,X Inactive Specific Transcript,,RNA Gene,171.8,71
+309,RELN,Reelin,P78509,Protein Coding,171.6,88
+310,IL7R,Interleukin 7 Receptor,P16871,Protein Coding,171.5,92
+311,LAMP2,Lysosome Associated Membrane Protein 2,P13473,Protein Coding,171.4,85
+312,MMP9,Matrix Metallopeptidase 9,P14780,Protein Coding,171.0,94
+313,TBXAS1,Thromboxane A Synthase 1,P24557,Protein Coding,170.7,90
+314,HNRNPH2,Heterogeneous Nuclear Ribonucleoprotein H2,P55795,Protein Coding,170.6,78
+315,CYBB,Cytochrome B-245 Beta Chain,P04839,Protein Coding,169.9,91
+316,OPHN1,Oligophrenin 1,O60890,Protein Coding,169.0,86
+317,NR1H3,Nuclear Receptor Subfamily 1 Group H Member 3,Q13133,Protein Coding,168.7,94
+318,MECP2,Methyl-CpG Binding Protein 2,P51608,Protein Coding,168.5,95
+319,COL1A1,Collagen Type I Alpha 1 Chain,P02452,Protein Coding,168.1,97
+320,SARM1,Sterile Alpha And TIR Motif Containing 1,Q6SZW1,Protein Coding,168.1,82
+321,HRAS,"HRas Proto-Oncogene, GTPase",P01112,Protein Coding,167.9,95
+322,MAPK1,Mitogen-Activated Protein Kinase 1,P28482,Protein Coding,167.5,96
+323,TNFRSF11B,TNF Receptor Superfamily Member 11b,O00300,Protein Coding,167.2,86
+324,RAPH1,Ras Association (RalGDS/AF-6) And Pleckstrin Homology Domains 1,Q70E73,Protein Coding,167.2,74
+325,CLCN7,Cl-/H+ Antiporter 7,P51798,Protein Coding,167.2,86
+326,PPP3CA,Protein Phosphatase 3 Catalytic Subunit Alpha,Q08209,Protein Coding,167.2,93
+327,GSN,Gelsolin,P06396,Protein Coding,166.7,94
+328,TUBB,Tubulin Beta Class I,P07437,Protein Coding,166.7,95
+329,LGI1,Leucine Rich Glioma Inactivated 1,O95970,Protein Coding,166.4,81
+330,ATM,ATM Serine/Threonine Kinase,Q13315,Protein Coding,166.4,98
+331,MICAL1,"Microtubule Associated Monooxygenase, Calponin And LIM Domain Containing 1",Q8TDZ2,Protein Coding,166.4,82
+332,CASP1,Caspase 1,P29466,Protein Coding,166.3,93
+333,OPA1,OPA1 Mitochondrial Dynamin Like GTPase,O60313,Protein Coding,166.0,87
+334,GNAS,GNAS Complex Locus,"O95467, P63092, P84996, Q5JWF2",Protein Coding,165.9,97
+335,HGF,Hepatocyte Growth Factor,P14210,Protein Coding,165.8,95
+336,NOS1,Nitric Oxide Synthase 1,P29475,Protein Coding,165.7,94
+337,GFAP,Glial Fibrillary Acidic Protein,P14136,Protein Coding,165.7,92
+338,SAMD9L,Sterile Alpha Motif Domain Containing 9 Like,Q8IVG5,Protein Coding,165.0,65
+339,ADARB1,Adenosine Deaminase RNA Specific B1,P78563,Protein Coding,164.7,84
+340,GFER,"Growth Factor, Augmenter Of Liver Regeneration",P55789,Protein Coding,164.4,79
+341,CD40,CD40 Molecule,P25942,Protein Coding,164.4,96
+342,ICA1L,Islet Cell Autoantigen 1 Like,Q8NDH6,Protein Coding,164.3,65
+343,STRADB,STE20 Related Adaptor Beta,Q9C0K7,Protein Coding,164.2,76
+344,PARD3B,Par-3 Family Cell Polarity Regulator Beta,Q8TEW8,Protein Coding,164.1,76
+345,ATP7B,ATPase Copper Transporting Beta,P35670,Protein Coding,164.1,89
+346,PURA,Purine Rich Element Binding Protein A,Q00577,Protein Coding,164.0,76
+347,NLRP3,NLR Family Pyrin Domain Containing 3,Q96P20,Protein Coding,163.9,96
+348,BCL2,BCL2 Apoptosis Regulator,P10415,Protein Coding,163.8,94
+349,RPS2,Ribosomal Protein S2,P15880,Protein Coding,163.8,89
+350,CYFIP2,Cytoplasmic FMR1 Interacting Protein 2,Q96F07,Protein Coding,163.6,87
+351,BTK,Bruton Tyrosine Kinase,Q06187,Protein Coding,163.4,95
+352,FLACC1,Flagellum Associated Containing Coiled-Coil Domains 1,Q96Q35,Protein Coding,163.1,59
+353,CA2,Carbonic Anhydrase 2,P00918,Protein Coding,163.1,88
+354,GAS5,Growth Arrest Specific 5,,RNA Gene,162.9,68
+355,DNMT3A,DNA Methyltransferase 3 Alpha,Q9Y6K1,Protein Coding,162.8,95
+356,TNFSF11,TNF Superfamily Member 11,O14788,Protein Coding,162.7,91
+357,NBEAL1,Neurobeachin Like 1,Q6ZS30,Protein Coding,162.6,64
+358,NGF,Nerve Growth Factor,P01138,Protein Coding,162.6,93
+359,IGF1R,Insulin Like Growth Factor 1 Receptor,P08069,Protein Coding,162.4,96
+360,SMPD1,Sphingomyelin Phosphodiesterase 1,P17405,Protein Coding,162.3,91
+361,NFE2L2,NFE2 Like BZIP Transcription Factor 2,Q16236,Protein Coding,162.0,97
+362,HADH,Hydroxyacyl-CoA Dehydrogenase,Q16836,Protein Coding,161.9,90
+363,PLCE1,Phospholipase C Epsilon 1,Q9P212,Protein Coding,161.8,92
+364,ADAM22,ADAM Metallopeptidase Domain 22,Q9P0K1,Protein Coding,161.6,84
+365,NEFL,Neurofilament Light Chain,P07196,Protein Coding,161.4,87
+366,LAMB2,Laminin Subunit Beta 2,P55268,Protein Coding,161.1,92
+367,FGFR1,Fibroblast Growth Factor Receptor 1,P11362,Protein Coding,161.1,98
+368,SNHG4,Small Nucleolar RNA Host Gene 4,,RNA Gene,160.9,57
+369,FXR1,FMR1 Autosomal Homolog 1,P51114,Protein Coding,160.8,86
+370,YWHAQ,Tyrosine 3-Monooxygenase/Tryptophan 5-Monooxygenase Activation Protein Theta,P27348,Protein Coding,160.5,81
+371,MUSK,Muscle Associated Receptor Tyrosine Kinase,O15146,Protein Coding,160.4,87
+372,ANK3,Ankyrin 3,Q12955,Protein Coding,160.3,92
+373,FOXP3,Forkhead Box P3,Q9BZS1,Protein Coding,160.2,89
+374,GLS,Glutaminase,O94925,Protein Coding,160.1,90
+375,APOA1,Apolipoprotein A1,P02647,Protein Coding,159.7,96
+376,ELP1,Elongator Acetyltransferase Complex Subunit 1,O95163,Protein Coding,159.3,83
+377,CTSD,Cathepsin D,P07339,Protein Coding,159.3,93
+378,TRRAP,Transformation/Transcription Domain Associated Protein,Q9Y4A5,Protein Coding,159.2,90
+379,PDCD1,Programmed Cell Death 1,Q15116,Protein Coding,159.2,90
+380,COQ2,"Coenzyme Q2, Polyprenyltransferase",Q96H96,Protein Coding,159.1,79
+381,GRM1,Glutamate Metabotropic Receptor 1,Q13255,Protein Coding,159.0,91
+382,PAX2,Paired Box 2,Q02962,Protein Coding,158.9,88
+383,CASP8,Caspase 8,Q14790,Protein Coding,158.6,97
+384,TRAK2,Trafficking Kinesin Protein 2,O60296,Protein Coding,158.6,73
+385,STAT3,Signal Transducer And Activator Of Transcription 3,P40763,Protein Coding,158.4,99
+386,HTT,Huntingtin,P42858,Protein Coding,158.4,92
+387,CTLA4,Cytotoxic T-Lymphocyte Associated Protein 4,P16410,Protein Coding,158.4,92
+388,NTHL1,Nth Like DNA Glycosylase 1,P78549,Protein Coding,158.3,87
+389,NFKB1,Nuclear Factor Kappa B Subunit 1,P19838,Protein Coding,158.1,98
+390,RBMX,RNA Binding Motif Protein X-Linked,P38159,Protein Coding,158.1,88
+391,C19orf12,Chromosome 19 Open Reading Frame 12,Q9NSK7,Protein Coding,158.0,70
+392,SOST,Sclerostin,Q9BQB4,Protein Coding,157.7,81
+393,GALC,Galactosylceramidase,P54803,Protein Coding,157.7,80
+394,AKT1,AKT Serine/Threonine Kinase 1,P31749,Protein Coding,157.6,99
+395,EPO,Erythropoietin,P01588,Protein Coding,157.6,89
+396,ALDOA,"Aldolase, Fructose-Bisphosphate A",P04075,Protein Coding,157.3,92
+397,CASK,Calcium/Calmodulin Dependent Serine Protein Kinase,O14936,Protein Coding,157.3,92
+398,KARS1,Lysyl-TRNA Synthetase 1,Q15046,Protein Coding,157.2,88
+399,MTAP,Methylthioadenosine Phosphorylase,Q13126,Protein Coding,156.9,88
+400,DMD,Dystrophin,P11532,Protein Coding,156.8,93
+401,SCN1A,Sodium Voltage-Gated Channel Alpha Subunit 1,P35498,Protein Coding,156.8,91
+402,IRF5,Interferon Regulatory Factor 5,Q13568,Protein Coding,156.7,89
+403,IL2RG,Interleukin 2 Receptor Subunit Gamma,P31785,Protein Coding,156.1,92
+404,HNRNPR,Heterogeneous Nuclear Ribonucleoprotein R,O43390,Protein Coding,156.0,86
+405,MRPS34,Mitochondrial Ribosomal Protein S34,P82930,Protein Coding,156.0,73
+406,CASP3,Caspase 3,P42574,Protein Coding,155.7,90
+407,MBP,Myelin Basic Protein,P02686,Protein Coding,155.5,87
+408,CALM1,Calmodulin 1,P0DP23,Protein Coding,155.5,95
+409,NIF3L1,NGG1 Interacting Factor 3 Like 1,Q9GZT8,Protein Coding,155.3,66
+410,HSD17B10,Hydroxysteroid 17-Beta Dehydrogenase 10,Q99714,Protein Coding,155.3,91
+411,IGFALS,Insulin Like Growth Factor Binding Protein Acid Labile Subunit,P35858,Protein Coding,155.1,75
+412,CDK15,Cyclin Dependent Kinase 15,Q96Q40,Protein Coding,155.0,70
+413,IL10,Interleukin 10,P22301,Protein Coding,155.0,94
+414,RPLP0P6,Ribosomal Protein Lateral Stalk Subunit P0 Pseudogene 6,Q8NHW5,Pseudogene,155.0,55
+415,DBH,Dopamine Beta-Hydroxylase,P09172,Protein Coding,154.9,88
+416,ERVW-1,"Endogenous Retrovirus Group W Member 1, Envelope",Q9UQF0,Protein Coding,154.8,61
+417,TNIP1,TNFAIP3 Interacting Protein 1,Q15025,Protein Coding,154.1,82
+418,XRCC1,X-Ray Repair Cross Complementing 1,P18887,Protein Coding,153.8,92
+419,FXN,Frataxin,Q16595,Protein Coding,153.8,87
+420,CARF,Calcium Responsive Transcription Factor,Q8N187,Protein Coding,153.7,65
+421,BET1,Bet1 Golgi Vesicular Membrane Trafficking Protein,O15155,Protein Coding,153.1,76
+422,UBA1,Ubiquitin Like Modifier Activating Enzyme 1,P22314,Protein Coding,153.1,89
+423,SMN2,"Survival Of Motor Neuron 2, Centromeric",Q16637,Protein Coding,152.7,88
+424,APOL1,Apolipoprotein L1,O14791,Protein Coding,152.6,83
+425,PLAU,"Plasminogen Activator, Urokinase",P00749,Protein Coding,152.4,94
+426,SPTAN1,"Spectrin Alpha, Non-Erythrocytic 1",Q13813,Protein Coding,152.4,92
+427,DDX20,DEAD-Box Helicase 20,Q9UHI6,Protein Coding,152.3,83
+428,PLA2G6,Phospholipase A2 Group VI,O60733,Protein Coding,152.3,91
+429,GJB1,Gap Junction Protein Beta 1,P08034,Protein Coding,152.2,82
+430,TYMP,Thymidine Phosphorylase,P19971,Protein Coding,152.2,90
+431,HNRNPK,Heterogeneous Nuclear Ribonucleoprotein K,P61978,Protein Coding,152.0,93
+432,GRIN1,Glutamate Ionotropic Receptor NMDA Type Subunit 1,Q05586,Protein Coding,151.9,94
+433,KRIT1,KRIT1 Ankyrin Repeat Containing,O00522,Protein Coding,151.7,81
+434,SPATA2,Spermatogenesis Associated 2,Q9UM82,Protein Coding,151.6,66
+435,IL6,Interleukin 6,P05231,Protein Coding,151.6,92
+436,ADAM10,ADAM Metallopeptidase Domain 10,O14672,Protein Coding,151.5,95
+437,RBM45,RNA Binding Motif Protein 45,Q8IUH3,Protein Coding,151.3,66
+438,ABCA1,ATP Binding Cassette Subfamily A Member 1,O95477,Protein Coding,151.2,95
+439,AFG3L2,AFG3 Like Matrix AAA Peptidase Subunit 2,Q9Y4W6,Protein Coding,151.2,86
+440,MIR320A,MicroRNA 320a,,RNA Gene,151.1,70
+441,MTHFR,Methylenetetrahydrofolate Reductase,P42898,Protein Coding,150.9,92
+442,PARS2,"Prolyl-TRNA Synthetase 2, Mitochondrial",Q7L3T8,Protein Coding,150.8,71
+443,ACTL6B,Actin Like 6B,O94805,Protein Coding,150.5,85
+444,FN1,Fibronectin 1,P02751,Protein Coding,150.5,98
+445,KCNA1,Potassium Voltage-Gated Channel Subfamily A Member 1,Q09470,Protein Coding,150.4,87
+446,TPP1,Tripeptidyl Peptidase 1,O14773,Protein Coding,150.3,85
+447,RIPK1,Receptor Interacting Serine/Threonine Kinase 1,Q13546,Protein Coding,150.3,95
+448,TRAF3,TNF Receptor Associated Factor 3,Q13114,Protein Coding,150.2,94
+449,PRKN,Parkin RBR E3 Ubiquitin Protein Ligase,O60260,Protein Coding,150.2,95
+450,NTRK2,Neurotrophic Receptor Tyrosine Kinase 2,Q16620,Protein Coding,150.0,97
+451,PRPS1,Phosphoribosyl Pyrophosphate Synthetase 1,P60891,Protein Coding,149.9,87
+452,GBA2,Glucosylceramidase Beta 2,Q9HCG7,Protein Coding,149.8,81
+453,HSPB1,Heat Shock Protein Family B (Small) Member 1,P04792,Protein Coding,149.8,94
+454,BCL11B,BCL11 Transcription Factor B,Q9C0K0,Protein Coding,149.7,82
+455,HPRT1,Hypoxanthine Phosphoribosyltransferase 1,P00492,Protein Coding,149.7,86
+456,CRYAB,Crystallin Alpha B,P02511,Protein Coding,149.7,86
+457,PTPRC,Protein Tyrosine Phosphatase Receptor Type C,P08575,Protein Coding,149.6,97
+458,VDR,Vitamin D Receptor,P11473,Protein Coding,149.6,93
+459,H19,H19 Imprinted Maternally Expressed Transcript,,RNA Gene,149.5,72
+460,ERCC8,"ERCC Excision Repair 8, CSA Ubiquitin Ligase Complex Subunit",Q13216,Protein Coding,149.3,89
+461,ABCD1,ATP Binding Cassette Subfamily D Member 1,P33897,Protein Coding,149.2,85
+462,IKBKG,Inhibitor Of Nuclear Factor Kappa B Kinase Regulatory Subunit Gamma,Q9Y6K9,Protein Coding,149.1,93
+463,DLX5,Distal-Less Homeobox 5,P56178,Protein Coding,148.8,84
+464,DAG1,Dystroglycan 1,Q14118,Protein Coding,148.5,93
+465,NRG1,Neuregulin 1,Q02297,Protein Coding,148.4,96
+466,GJC2,Gap Junction Protein Gamma 2,Q5T442,Protein Coding,148.2,74
+467,USP9X,Ubiquitin Specific Peptidase 9 X-Linked,Q93008,Protein Coding,148.0,87
+468,SMAD3,SMAD Family Member 3,P84022,Protein Coding,147.7,97
+469,SURF1,SURF1 Cytochrome C Oxidase Assembly Factor,Q15526,Protein Coding,147.7,78
+470,SLCO2A1,Solute Carrier Organic Anion Transporter Family Member 2A1,Q92959,Protein Coding,147.7,82
+471,EIF4A1,Eukaryotic Translation Initiation Factor 4A1,P60842,Protein Coding,147.6,89
+472,PCSK9,Proprotein Convertase Subtilisin/Kexin Type 9,Q8NBP7,Protein Coding,147.5,93
+473,MIR93,MicroRNA 93,,RNA Gene,147.4,70
+474,WT1,WT1 Transcription Factor,P19544,Protein Coding,147.2,95
+475,GPX1,Glutathione Peroxidase 1,P07203,Protein Coding,147.1,86
+476,KDM6A,Lysine Demethylase 6A,O15550,Protein Coding,147.1,89
+477,TJP1,Tight Junction Protein 1,Q07157,Protein Coding,146.8,95
+478,LAMB1,Laminin Subunit Beta 1,P07942,Protein Coding,146.8,94
+479,KDR,Kinase Insert Domain Receptor,P35968,Protein Coding,146.8,95
+480,ATRX,ATRX Chromatin Remodeler,P46100,Protein Coding,146.7,92
+481,AARS2,"Alanyl-TRNA Synthetase 2, Mitochondrial",Q5JTZ9,Protein Coding,146.6,86
+482,ATAD3A,ATPase Family AAA Domain Containing 3A,Q9NVI7,Protein Coding,146.2,78
+483,HK1,Hexokinase 1,P19367,Protein Coding,146.1,95
+484,HIF1A,Hypoxia Inducible Factor 1 Subunit Alpha,Q16665,Protein Coding,145.8,97
+485,MIR98,MicroRNA 98,,RNA Gene,145.8,70
+486,KCNJ10,Potassium Inwardly Rectifying Channel Subfamily J Member 10,P78508,Protein Coding,145.7,85
+487,DNAAF11,Dynein Axonemal Assembly Factor 11,Q86X45,Protein Coding,145.7,75
+488,PEX7,Peroxisomal Biogenesis Factor 7,O00628,Protein Coding,145.6,82
+489,MAP2K2,Mitogen-Activated Protein Kinase Kinase 2,P36507,Protein Coding,145.6,97
+490,LRP1,LDL Receptor Related Protein 1,Q07954,Protein Coding,145.5,94
+491,MSTN,Myostatin,O14793,Protein Coding,145.3,82
+492,MAPK3,Mitogen-Activated Protein Kinase 3,P27361,Protein Coding,145.0,97
+493,FHL1,Four And A Half LIM Domains 1,Q13642,Protein Coding,144.6,83
+494,ITGB4,Integrin Subunit Beta 4,P16144,Protein Coding,144.5,94
+495,MCOLN1,Mucolipin TRP Cation Channel 1,Q9GZU1,Protein Coding,144.4,83
+496,CYP3A4,Cytochrome P450 Family 3 Subfamily A Member 4,P08684,Protein Coding,144.4,94
+497,MT-ATP6,Mitochondrially Encoded ATP Synthase Membrane Subunit 6,P00846,Protein Coding,144.3,78
+498,SHH,Sonic Hedgehog Signaling Molecule,Q15465,Protein Coding,144.3,92
+499,HDAC4,Histone Deacetylase 4,P56524,Protein Coding,144.3,97
+500,PIEZO2,Piezo Type Mechanosensitive Ion Channel Component 2,Q9H5I5,Protein Coding,144.1,76
+501,SLC16A1,Solute Carrier Family 16 Member 1,P53985,Protein Coding,144.0,91
+502,CAMTA1,Calmodulin Binding Transcription Activator 1,Q9Y6Y1,Protein Coding,143.9,77
+503,SOX2,SRY-Box Transcription Factor 2,P48431,Protein Coding,143.9,86
+504,KEAP1,Kelch Like ECH Associated Protein 1,Q14145,Protein Coding,143.7,93
+505,BRAF,"B-Raf Proto-Oncogene, Serine/Threonine Kinase",P15056,Protein Coding,143.7,98
+506,CD58,CD58 Molecule,P19256,Protein Coding,143.6,80
+507,CNTF,Ciliary Neurotrophic Factor,P26441,Protein Coding,143.5,70
+508,EBP,EBP Cholestenol Delta-Isomerase,Q15125,Protein Coding,143.0,83
+509,NOG,Noggin,Q13253,Protein Coding,143.0,82
+510,MYC,"MYC Proto-Oncogene, BHLH Transcription Factor",P01106,Protein Coding,143.0,98
+511,DHX9,DExH-Box Helicase 9,Q08211,Protein Coding,142.9,89
+512,SNHG1,Small Nucleolar RNA Host Gene 1,,RNA Gene,142.9,64
+513,ACTB,Actin Beta,P60709,Protein Coding,142.8,96
+514,RRM2B,Ribonucleotide Reductase Regulatory TP53 Inducible Subunit M2B,Q7LG56,Protein Coding,142.8,91
+515,BCS1L,BCS1 Ubiquinol-Cytochrome C Reductase Complex Chaperone,Q9Y276,Protein Coding,142.8,82
+516,DNM1L,Dynamin 1L,O00429,Protein Coding,142.5,89
+517,MLST8,MTOR Associated Protein MLST8,Q9BVC4,Protein Coding,142.4,90
+518,NGLY1,N-Glycanase 1,Q96IV0,Protein Coding,142.3,77
+519,L1CAM,L1 Cell Adhesion Molecule,P32004,Protein Coding,142.2,89
+520,HACE1,HECT Domain And Ankyrin Repeat Containing E3 Ubiquitin Protein Ligase 1,Q8IYU2,Protein Coding,141.9,82
+521,SCN9A,Sodium Voltage-Gated Channel Alpha Subunit 9,Q15858,Protein Coding,141.7,90
+522,MTMR8,Myotubularin Related Protein 8,Q96EF0,Protein Coding,141.6,72
+523,HDAC8,Histone Deacetylase 8,Q9BY41,Protein Coding,141.6,93
+524,ADAR,Adenosine Deaminase RNA Specific,P55265,Protein Coding,141.6,92
+525,EPS15,Epidermal Growth Factor Receptor Pathway Substrate 15,P42566,Protein Coding,141.6,89
+526,CD14,CD14 Molecule,P08571,Protein Coding,141.5,86
+527,MIR222,MicroRNA 222,,RNA Gene,141.5,72
+528,HDAC6,Histone Deacetylase 6,Q9UBN7,Protein Coding,141.5,95
+529,CXCR4,C-X-C Motif Chemokine Receptor 4,P61073,Protein Coding,141.4,95
+530,MT-RNR2,Mitochondrially Encoded 16S RRNA,"A0A3G1DIU6, A0A3G1DJK2, A0A3G1DJL1, A0A3G1DJL7, A0A3G1DJN1, A0A3G1DJQ2, Q8IVG9",RNA Gene,141.2,73
+531,OTC,Ornithine Transcarbamylase,P00480,Protein Coding,141.1,89
+532,SPIN4,Spindlin Family Member 4,Q56A73,Protein Coding,141.1,53
+533,SRI,Sorcin,P30626,Protein Coding,141.1,82
+534,SCN7A,Sodium Voltage-Gated Channel Alpha Subunit 7,Q01118,Protein Coding,141.0,84
+535,MIR142,MicroRNA 142,,RNA Gene,140.8,63
+536,GARS1,Glycyl-TRNA Synthetase 1,P41250,Protein Coding,140.8,86
+537,TLR3,Toll Like Receptor 3,O15455,Protein Coding,140.7,94
+538,RNF31,Ring Finger Protein 31,Q96EP0,Protein Coding,140.6,87
+539,SLC25A3,Solute Carrier Family 25 Member 3,Q00325,Protein Coding,140.6,79
+540,LOC644462,STE20 Related Adaptor Beta Pseudogene,,Pseudogene,140.5,14
+541,VLDLR,Very Low Density Lipoprotein Receptor,P98155,Protein Coding,140.4,89
+542,PARP1,Poly(ADP-Ribose) Polymerase 1,P09874,Protein Coding,140.4,97
+543,GNPTG,N-Acetylglucosamine-1-Phosphate Transferase Subunit Gamma,Q9UJJ9,Protein Coding,140.3,74
+544,CD40LG,CD40 Ligand,P29965,Protein Coding,140.1,91
+545,TTN,Titin,Q8WZ42,Protein Coding,140.1,91
+546,XK,"X-Linked Kx Blood Group Antigen, Kell And VPS13A Binding Protein",P51811,Protein Coding,140.1,70
+547,CFLAR-AS1,CFLAR Antisense RNA 1,,RNA Gene,140.1,57
+548,SLC35A2,Solute Carrier Family 35 Member A2,P78381,Protein Coding,140.0,76
+549,TCIRG1,"T Cell Immune Regulator 1, ATPase H+ Transporting V0 Subunit A3",Q13488,Protein Coding,140.0,88
+550,UBE2I,Ubiquitin Conjugating Enzyme E2 I,P63279,Protein Coding,140.0,90
+551,OLIG2,Oligodendrocyte Transcription Factor 2,Q13516,Protein Coding,140.0,73
+552,MAPK8IP3,Mitogen-Activated Protein Kinase 8 Interacting Protein 3,Q9UPT6,Protein Coding,140.0,81
+553,SLC25A5,Solute Carrier Family 25 Member 5,P05141,Protein Coding,139.9,84
+554,AZGP1,"Alpha-2-Glycoprotein 1, Zinc-Binding",P25311,Protein Coding,139.9,78
+555,HMOX1,Heme Oxygenase 1,P09601,Protein Coding,139.7,93
+556,INF2,Inverted Formin 2,Q27J81,Protein Coding,139.6,78
+557,EEF2,Eukaryotic Translation Elongation Factor 2,P13639,Protein Coding,139.6,94
+558,EXOSC3,Exosome Component 3,Q9NQT5,Protein Coding,139.6,83
+559,KIF22,Kinesin Family Member 22,Q14807,Protein Coding,139.5,87
+560,PTGS2,Prostaglandin-Endoperoxide Synthase 2,P35354,Protein Coding,139.3,91
+561,SYNJ1,Synaptojanin 1,O43426,Protein Coding,139.2,89
+562,RTN4,Reticulon 4,Q9NQC3,Protein Coding,139.2,86
+563,SLC22A5,Solute Carrier Family 22 Member 5,O76082,Protein Coding,139.2,90
+564,RAC1,Rac Family Small GTPase 1,P63000,Protein Coding,139.2,96
+565,MIR145,MicroRNA 145,,RNA Gene,139.2,69
+566,BIRC2,Baculoviral IAP Repeat Containing 2,Q13490,Protein Coding,139.1,92
+567,BIRC3,Baculoviral IAP Repeat Containing 3,Q13489,Protein Coding,139.1,91
+568,HNRNPU,Heterogeneous Nuclear Ribonucleoprotein U,Q00839,Protein Coding,139.0,91
+569,SCN10A,Sodium Voltage-Gated Channel Alpha Subunit 10,Q9Y5Y9,Protein Coding,139.0,90
+570,DDC,Dopa Decarboxylase,P20711,Protein Coding,139.0,92
+571,RPS4X,Ribosomal Protein S4 X-Linked,P62701,Protein Coding,138.9,89
+572,SDHA,Succinate Dehydrogenase Complex Flavoprotein Subunit A,P31040,Protein Coding,138.8,93
+573,TFR2,Transferrin Receptor 2,Q9UP52,Protein Coding,138.7,87
+574,SLC16A2,Solute Carrier Family 16 Member 2,P36021,Protein Coding,138.7,81
+575,SRR,Serine Racemase,Q9GZT4,Protein Coding,138.6,76
+576,JAG1,Jagged Canonical Notch Ligand 1,P78504,Protein Coding,138.6,95
+577,MMP2,Matrix Metallopeptidase 2,P08253,Protein Coding,138.5,95
+578,ITGA4,Integrin Subunit Alpha 4,P13612,Protein Coding,138.5,95
+579,GALNT3,Polypeptide N-Acetylgalactosaminyltransferase 3,Q14435,Protein Coding,138.3,82
+580,MIF,Macrophage Migration Inhibitory Factor,P14174,Protein Coding,138.3,87
+581,LRSAM1,Leucine Rich Repeat And Sterile Alpha Motif Containing 1,Q6UWE0,Protein Coding,138.3,82
+582,SNCG,Synuclein Gamma,O76070,Protein Coding,138.3,73
+583,CPT1A,Carnitine Palmitoyltransferase 1A,P50416,Protein Coding,138.2,93
+584,FOXP1,Forkhead Box P1,Q9H334,Protein Coding,138.1,88
+585,IGHMBP2,Immunoglobulin Mu DNA Binding Protein 2,P38935,Protein Coding,138.1,84
+586,LOC126807526,CDK7 Strongly-Dependent Group 2 Enhancer GRCh37_chr5:138657767-138658966,,Functional Element,138.1,51
+587,PINK1,PTEN Induced Kinase 1,Q9BXM7,Protein Coding,138.0,91
+588,PWAR1,Prader Willi/Angelman Region RNA 1,,RNA Gene,138.0,62
+589,ZIC2,Zic Family Zinc Finger 2,O95409,Protein Coding,138.0,77
+590,EEF1A1,Eukaryotic Translation Elongation Factor 1 Alpha 1,P68104,Protein Coding,138.0,89
+591,JAK2,Janus Kinase 2,O60674,Protein Coding,137.9,97
+592,CRBN,Cereblon,Q96SW2,Protein Coding,137.7,88
+593,INSR,Insulin Receptor,P06213,Protein Coding,137.6,96
+594,LEMD3,LEM Domain Containing 3,Q9Y2U8,Protein Coding,137.4,85
+595,HNRNPL,Heterogeneous Nuclear Ribonucleoprotein L,P14866,Protein Coding,137.3,88
+596,NUP62,Nucleoporin 62,P37198,Protein Coding,137.3,89
+597,TYK2,Tyrosine Kinase 2,P29597,Protein Coding,137.2,97
+598,MAP3K7,Mitogen-Activated Protein Kinase Kinase Kinase 7,O43318,Protein Coding,137.2,96
+599,MYH7,Myosin Heavy Chain 7,P12883,Protein Coding,137.2,88
+600,PPP3CC,Protein Phosphatase 3 Catalytic Subunit Gamma,P48454,Protein Coding,137.1,88

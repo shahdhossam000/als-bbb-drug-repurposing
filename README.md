@@ -47,11 +47,11 @@ Venny 2.1 intersection of the two top-500 lists: 376 ALS-only, 124 shared, 376 n
 
 ![KEGG dot plot](04_enrichment/KEGG_dotplot.png)
 
-Enrichr KEGG_2021_Human on the 116 shared genes. Top term: Pathways of neurodegeneration, adjusted p = 2.0e-34.
+Enrichr KEGG_2021_Human on the 116 shared genes. Top term: Pathways of neurodegeneration, adjusted p = 4.9e-32.
 
 ![GO biological process dot plot](04_enrichment/GO_BP_dotplot.png)
 
-GO Biological Process 2023. Top term: Negative Regulation Of Apoptotic Process, adjusted p = 5.9e-24.
+GO Biological Process 2023. Top term: Negative Regulation Of Apoptotic Process, adjusted p = 1.4e-20.
 
 ![GO molecular function dot plot](04_enrichment/GO_MF_dotplot.png)
 

@@ -1,6 +1,6 @@
 # Network-Based Hub Gene Discovery and Blood-Brain-Barrier-Aware Docking Prioritize Trifluoperazine and Celecoxib as Candidate AKT1 Inhibitors in Amyotrophic Lateral Sclerosis
 
-Amyotrophic lateral sclerosis and neuroinflammation share a large part of their gene lists. This project asks which of those shared genes sit at the centre of the protein interaction network, and which FDA-approved drugs that already cross the blood-brain barrier act on them. Starting from the top 500 genes of each list, it narrows to 116 protein-coding genes shared by both, builds a STRING network of 800 interactions among 111 proteins with AKT1, NFKB1, STAT3, BCL2 and TNF as the hubs, screens the drugs that target those hubs for blood-brain barrier permeability, and docks the permeable ones against AKT1. Seven of the ten drugs are predicted to cross the barrier, and the two best docking scores are trifluoperazine at -9.2 and celecoxib at -8.6 kcal/mol.
+Amyotrophic lateral sclerosis and neuroinflammation share a large part of their gene lists. This project asks which of those shared genes sit at the centre of the protein interaction network, and which FDA-approved drugs that already cross the blood-brain barrier act on them. Starting from the top 500 genes of each list, it narrows to 116 protein-coding genes shared by both, builds a STRING network of 800 interactions among 111 proteins with AKT1, NFKB1, STAT3, BCL2 and TNF as the hubs, screens the drugs that target those hubs for blood-brain barrier permeability, prepares and checks the docking inputs, and docks the permeable ones against AKT1. Seven of the ten drugs are predicted to cross the barrier, and the two best docking scores are trifluoperazine at -9.2 and celecoxib at -8.6 kcal/mol.
 
 An advanced expansion then asks two harder questions. Does the same drug hold up across all five hubs rather than AKT1 alone, and are the five hubs actually differentially expressed in patient tissue? Six drugs were docked against all five hub proteins (30 runs), and the five hubs were tested in two public ALS datasets (whole blood and spinal cord). Trifluoperazine and celecoxib reach -8.0 kcal/mol or better on three of the five targets, and none of the five hubs passes a |log2FC| >= 1.0 threshold in either dataset.
 
@@ -52,10 +52,11 @@ The repository holds the analysis behind the platform, not the platform's own so
 3. Build the STRING v12 network for those genes at a 0.700 confidence cut-off and rank hubs by CytoHubba MCC and degree.
 4. Run Enrichr KEGG and GO enrichment on the shared genes.
 5. Take the FDA-approved drugs targeting the five hubs from DGIdb, predict their BBB permeability with ADMETlab 2.0, and keep the permeable ones.
-6. Dock each permeable drug against human AKT1 with CB-Dock3 (AutoDock Vina 1.2) and compare the scores.
-7. Repeat the docking for every permeable drug against all five hub proteins (AKT1, NFKB1, STAT3, BCL2, TNF), 30 runs, and read the matrix for drugs that hold across targets.
-8. Check which cavity each pose actually landed in against the reference inhibitor of each structure, so a score is not mistaken for a specific site.
-9. Test the five hubs for differential expression in real ALS tissue: GSE112676 whole blood (microarray) and GSE153960 cervical spinal cord (RNA-seq).
+6. Prepare the five hub structures and the six drugs for docking, recording what each receptor file contains, what is stripped and what is kept, and redock each structure's own crystallised ligand to check that the engine reproduces a known pose before any drug is scored.
+7. Dock each permeable drug against human AKT1 with CB-Dock3 (AutoDock Vina 1.2) and compare the scores.
+8. Repeat the docking for every permeable drug against all five hub proteins (AKT1, NFKB1, STAT3, BCL2, TNF), 30 runs, and read the matrix for drugs that hold across targets.
+9. Check which cavity each pose actually landed in against the reference inhibitor of each structure, so a score is not mistaken for a specific site.
+10. Test the five hubs for differential expression in real ALS tissue: GSE112676 whole blood (microarray) and GSE153960 cervical spinal cord (RNA-seq).
 
 ## Figures
 
@@ -116,6 +117,7 @@ None of the five hubs reaches |log2FC| >= 1.0 in blood or spinal cord. AKT1 is d
 - 03_string_network — STRING network edges (confidence 0.700, Homo sapiens), node degrees, top-5 hub genes.
 - 04_enrichment — Enrichr KEGG and GO results (tables + dot plots).
 - 05_drugs_BBB_screening — FDA-approved drugs from DGIdb for the hub genes, SMILES, ADMETlab 2.0 BBB calls.
+- 05b_pre_docking_validation — the pre-docking record: what each receptor entry contains, the protein and ligand preparation, and a redocking control against each structure's own crystallised ligand, with the run logs, poses and the report (Pre-Docking_Preparation_and_Validation.pdf).
 - 06_docking — 3D ligands, docking output against AKT1 (PDB 4EKL), Docking_results.csv and Fig_docking.png.
 - 09_scripts — the two scripts that rebuild the Venn figure and the docking figure from the raw data.
 - 10_multitarget_docking — the 30-run matrix: per-target folders with pose, complex and cavity table, cleaned receptors, master and cavity CSVs, the STAT3 SH2 pass, heatmap (PNG + PDF) and RESULTS_NOTE.md.

@@ -1,0 +1,32 @@
+Commands as executed (working directory /tmp/predock)
+======================================================
+
+Receptor preparation (Meeko 0.9.0), one per receptor file:
+mk_prepare_receptor.py --read_pdb receptor_4EKL_AKT1.pdb -o receptor_4EKL_AKT1 -p --charge_model gasteiger
+mk_prepare_receptor.py --read_pdb receptor_1NFK_NFKB1.pdb -o receptor_1NFK_NFKB1 -p --charge_model gasteiger
+mk_prepare_receptor.py --read_pdb receptor_6NJS_STAT3.pdb -o receptor_6NJS_STAT3 -p --charge_model gasteiger -a --default_altloc A
+mk_prepare_receptor.py --read_pdb receptor_6O0K_BCL2.pdb -o receptor_6O0K_BCL2 -p --charge_model gasteiger -a --default_altloc A
+mk_prepare_receptor.py --read_pdb receptor_2AZ5_TNF.pdb -o receptor_2AZ5_TNF -p --charge_model gasteiger -a --default_altloc A
+
+Native ligand preparation (Meeko 0.9.0) from the chemical component ideal conformer:
+mk_prepare_ligand.py -i 0RF_ideal.sdf -o lig/0RF.pdbqt
+mk_prepare_ligand.py -i LBM_ideal.sdf -o lig/LBM.pdbqt
+mk_prepare_ligand.py -i KQV_ideal.sdf -o lig/KQV.pdbqt
+mk_prepare_ligand.py -i 307_ideal.sdf -o lig/307.pdbqt
+
+Redocking runs (AutoDock Vina 1.2.5):
+./vina --receptor rec/receptor_4EKL_AKT1.pdbqt --ligand lig/0RF.pdbqt --center_x 28.03 --center_y 5.22 --center_z 10.89 --size_x 24 --size_y 20 --size_z 23 --exhaustiveness 8 --num_modes 9 --seed 42 --out out/4EKL_0RF_e8.pdbqt > logs/4EKL_0RF_e8.log 2>&1
+./vina --receptor rec/receptor_6O0K_BCL2.pdbqt --ligand lig/LBM.pdbqt --center_x -15.32 --center_y 2.21 --center_z -9.59 --size_x 22 --size_y 25 --size_z 32 --exhaustiveness 8 --num_modes 9 --seed 42 --out out/6O0K_LBM_e8.pdbqt > logs/6O0K_LBM_e8.log 2>&1
+./vina --receptor rec/receptor_2AZ5_TNF.pdbqt --ligand lig/307.pdbqt --center_x -19.41 --center_y 74.65 --center_z 33.85 --size_x 22 --size_y 21 --size_z 21 --exhaustiveness 8 --num_modes 9 --seed 42 --out out/2AZ5_307_e8.pdbqt > logs/2AZ5_307_e8.log 2>&1
+./vina --receptor rec/receptor_4EKL_AKT1.pdbqt --ligand lig/0RF.pdbqt --center_x 28.03 --center_y 5.22 --center_z 10.89 --size_x 24 --size_y 20 --size_z 23 --exhaustiveness 32 --num_modes 9 --seed 42 --out out/4EKL_0RF_e32.pdbqt > logs/4EKL_0RF_e32.log 2>&1
+./vina --receptor rec/receptor_6NJS_STAT3.pdbqt --ligand lig/KQV.pdbqt --center_x 13.03 --center_y 55.64 --center_z 0.25 --size_x 22 --size_y 33 --size_z 24 --exhaustiveness 1 --num_modes 9 --seed 42 --out out/6NJS_KQV_e1.pdbqt > logs/6NJS_KQV_e1.log 2>&1
+
+Boron control (same receptor, bortezomib PDBQT prepared by Meeko):
+./vina --receptor rec/receptor_4EKL_AKT1.pdbqt --ligand lig6/Bortezomib.pdbqt --center_x 28.03 --center_y 5.22 --center_z 10.89 --size_x 24 --size_y 20 --size_z 23 --exhaustiveness 1 --num_modes 3 --seed 42 --out out/boron_test.pdbqt > logs/boron_test.log 2>&1
+
+RMSD calculation:
+python3 compute_results.py > results/rmsd_report.txt
+
+Abandoned runs (no output kept, not counted as results):
+6NJS at exhaustiveness 8 and 4: killed before completion, no poses written.
+Planned higher-exhaustiveness repeats for 6O0K and 2AZ5: never started.

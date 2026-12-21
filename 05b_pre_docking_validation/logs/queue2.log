@@ -1,0 +1,1 @@
+./queue2.sh: line 3:  1574 Killed                  ./vina --receptor "rec/${rec}" --ligand "lig/${lig}" --center_x "${4}" --center_y "${5}" --center_z "${6}" --size_x "${7}" --size_y "${8}" --size_z "${9}" --exhaustiveness "${10}" --num_modes 9 --seed 42 --out "out/${tag}.pdbqt" > "logs/${tag}.log" 2>&1

@@ -1,0 +1,7 @@
+AutoDock Vina 1.2.5
+Meeko 0.9.0
+RDKit 2026.09.2
+gemmi 0.7.5
+Dimorphite-DL 2.1.0
+Python 3.10
+Hardware: 1 CPU core, no GPU
